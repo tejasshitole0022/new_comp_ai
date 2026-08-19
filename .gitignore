@@ -1,38 +1,108 @@
-# Python
+# ─── Python ───────────────────────────────────────────────────────────────────
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
 *.pyo
+*.pyd
+*.egg
 *.egg-info/
-.venv/
-venv/
-env/
 dist/
 build/
+*.so
+.eggs/
+
+# ─── Virtual Environments ─────────────────────────────────────────────────────
 venv311/
+venv*/
 .venv311/
+env/
+ENV/
+.env/
+test.py
 
+backend/test.py
 
-# Environment
+# ─── Environment / Secrets ────────────────────────────────────────────────────
 .env
+.env.*
+!.env.example
 *.env.local
+backend/.env
+backend/.env.*
+!backend/.env.example
 
-# ChromaDB
+# ─── ChromaDB (runtime vector store — regenerated on each run) ────────────────
 chroma_store/
+backend/chroma_store/
 
-# Logs
+# ─── Logs ─────────────────────────────────────────────────────────────────────
 *.log
+logs/
 app.log
 
-# Node
+# ─── Testing ──────────────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+coverage.xml
+test_*.py
+backend/test.py
+
+# ─── Playwright ───────────────────────────────────────────────────────────────
+playwright-report/
+test-results/
+.playwright/
+
+# ─── Jupyter / IPython ────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ─── ML / Model caches ────────────────────────────────────────────────────────
+.cache/
+*.bin
+*.pt
+*.pth
+models/
+sentence_transformers_cache/
+
+# ─── Node / Frontend ──────────────────────────────────────────────────────────
 node_modules/
+frontend/node_modules/
 frontend/dist/
+frontend/build/
 frontend/.vite/
+.npm/
+.pnpm-store/
 
-# OS
+# ─── Docker ───────────────────────────────────────────────────────────────────
+.docker/
+docker-volumes/
+
+# ─── OS ───────────────────────────────────────────────────────────────────────
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
+desktop.ini
 
-# IDE
+# ─── IDE / Editors ────────────────────────────────────────────────────────────
 .vscode/
 .idea/
 *.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# ─── Misc ─────────────────────────────────────────────────────────────────────
+*.tmp
+*.bak
+*.orig
+*.rej
